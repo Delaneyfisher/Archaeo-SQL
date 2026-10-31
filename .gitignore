@@ -1,0 +1,19 @@
+# Raw data from ADS and other archives (licenses differ; do not redistribute)
+data/*
+!data/README.md
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Original archive formats
+*.mdb
+*.accdb
+*.xlsx
+*.xls
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db
