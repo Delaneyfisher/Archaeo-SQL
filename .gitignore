@@ -1,19 +1,26 @@
-# Raw data from ADS and other archives (licenses differ; do not redistribute)
+# Raw archive data: never commit (licences differ; link to the DOIs instead)
 data/*
 !data/README.md
 
-# Local databases
+# Site exports contain archive records: commit only if the licence allows
+exports/
+*_export/
+*_export.zip
+
+# Databases and notebook outputs
 *.db
 *.sqlite
-*.sqlite3
-
-# Original archive formats
 *.mdb
 *.accdb
+outputs/
+cross_site_output/
+
+# Raw spreadsheets and archives
 *.xlsx
 *.xls
 *.zip
 
-# System files
+# Python and Jupyter
+.ipynb_checkpoints/
+__pycache__/
 .DS_Store
-Thumbs.db
