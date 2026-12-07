@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this pipeline or its templates, please cite it as below."
+title: "Cleaning and combining archaeological finds data: a reusable pipeline tested on Silchester and Stanwick"
+type: software
+authors:
+  - family-names: "TODO-Surname"
+    given-names: "TODO-Given name"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/YOUR-USERNAME/YOUR-REPO"
+keywords:
+  - archaeology
+  - data cleaning
+  - data integration
+  - SQLite
+  - Romano-British
