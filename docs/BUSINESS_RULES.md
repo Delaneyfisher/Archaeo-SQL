@@ -34,7 +34,7 @@ The rules the database follows, written in plain language.
 
 1. A date expression is read into a `start_year` and `end_year` (BC negative, blank when open), with a certainty (`certain`, `uncertain`, or `check`) and a note on how it was read. When both years exist, the start is not later than the end.
 2. A find is classified by its latest possible date against its own site's conquest year: pre-conquest, post-conquest, post-Roman, or undated. Because this class is derived, it must be recalculated when the years or the conquest year change, applying a single consistent rule for ranges ending on the conquest year across every dataset.
-3. A find with no usable date is `undated` and is never counted as pre- or post-conquest.
+3. A find with no usable date is UNDATED and is never counted as pre- or post-conquest.
 4. `spans_conquest` is true only for a post-conquest find whose date range could also start before the conquest. `dated_by_context` is true when the date came from other finds in the context, not from the object itself.
 5. Every non-blank date expression has a row in **PERIOD_MAPPING**, and an export with an unmapped date is not allowed.
 
